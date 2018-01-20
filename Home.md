@@ -48,4 +48,5 @@ A: Вот список всех профилей, если нужного зде
 * CherryMX Low Profile
   * Ducky Blade
   * Vortex Race 3
+
 Лоупрофиль черри появились недавно, к слову, вот на почитать https://www.cherrymx.de/low-profile-rgb.html.
