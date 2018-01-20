@@ -31,4 +31,5 @@ A2: В реквесте укажи хотя бы бюджет, формат (п�
 [Список на DeskThority](http://deskthority.net/wiki/Keyboard_communities)
 
 #### Q: А мне вот нужна механика как на ноутбуке....
-A: Вот список всех профилей https://i.imgur.com/aF0WR9C.jpg . Видишь его? Забудь. Ничего, кроме Cherry, OEM, SA, DSA, Low почти нигде не юзается. А лоупрофильные клавы есть у Havit, Dareu, Tesoro с Kailh Low Profile; Ducky Blade, Vortex Race 3 с CherryMX Low Profile. Лоупрофиль черри появились недавно, к слову, вот на почитать https://www.cherrymx.de/low-profile-rgb.html .
+A: Вот список всех профилей 
+[!профили](https://i.imgur.com/aF0WR9C.jpg). Видишь его? Забудь. Ничего, кроме Cherry, OEM, SA, DSA, Low почти нигде не юзается. А лоупрофильные клавы есть у Havit, Dareu, Tesoro с Kailh Low Profile; Ducky Blade, Vortex Race 3 с CherryMX Low Profile. Лоупрофиль черри появились недавно, к слову, вот на почитать https://www.cherrymx.de/low-profile-rgb.html.
