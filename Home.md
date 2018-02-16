@@ -15,7 +15,8 @@ A: Самое главное — ощущениями. Из остальных �
 A1:
 * [Yandex Market](https://market.yandex.ru/)
 * [AliExpress](https://www.aliexpress.com/)
-* [Joy Buy](https://joybuy.com/)
+* [JoyBuy](https://joybuy.com/)
+* [GearBest](https://gearbest.com/)
 
 A2: В реквесте укажи хотя бы бюджет, формат (полноразмерная/TKL/80%/60%) и предпочтения по свитчам.
 
@@ -30,7 +31,8 @@ A2: В реквесте укажи хотя бы бюджет, формат (п�
 
 [Список на DeskThority](http://deskthority.net/wiki/Keyboard_communities)
 
-#### Q: А мне вот нужна механика как на ноутбуке....
+#### Q: Профили кейкапов?
+ 
 A: Вот список всех профилей, если нужного здесь нет, то забудь.
 ![профили](https://i.imgur.com/aF0WR9C.jpg)
 Ничего, кроме
@@ -40,13 +42,14 @@ A: Вот список всех профилей, если нужного зде
 * DSA
 * Low
 
-почти нигде не юзается. А лоупрофильные клавы есть
+почти нигде в стоке не юзается. Низкопрофильные клавиатуры есть
 * на Kailh Low Profile
   * Havit
   * Dareu
   * Tesoro
+ 
 * CherryMX Low Profile
   * Ducky Blade
   * Vortex Race 3
-
+ 
 Лоупрофиль черри появились недавно, к слову, вот на почитать https://www.cherrymx.de/low-profile-rgb.html.
