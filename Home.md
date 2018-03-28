@@ -53,5 +53,3 @@ A: Вот список всех профилей, если нужного зде
   * Vortex Race 3
 * Другое
   * Tesoro GRAM Spectrum - низкопрофильные капы, слегка укороченные свичти производства Kailh "TESORO AGILE"
- 
-Лоупрофиль черри появились недавно, к слову, вот на почитать https://www.cherrymx.de/low-profile-rgb.html.
