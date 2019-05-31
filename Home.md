@@ -26,6 +26,7 @@ A2: В реквесте укажи хотя бы бюджет (желатель�
 
 1. [DeskThority](http://deskthority.net/wiki/Main_Page)
 2. [/r/MechanicalKeyboards](https://www.reddit.com/r/MechanicalKeyboards/wiki/index)
+3. [Подробный авторский гайд от сообщества rumech](https://rumech.guide)
 
 #### Q: Какие самые крупные сайты, сообщества?
 
